@@ -1,13 +1,13 @@
 # Using Design Kit in a project
 
-Keep shared guidance in `kits/` and project decisions alongside the work. Adapt this example to existing project conventions. Design Kit works on its own.
+Keep shared guidance in `kits/` and project decisions alongside the work. Adapt this example to existing project conventions. Design Kit works on its own. The [combined installer](https://github.com/stevencasteel/agent-kit/blob/main/INSTALL.md) sets up both kits with one refresh helper.
 
 ```text
 your-project/
 ├── AGENTS.md              Entry point and startup instructions
 ├── kits/
 │   ├── design-kit/        Shared design guides and rules
-│   └── agent-kit/         Optional, planned coordination kit
+│   └── agent-kit/         Optional agent coordination guides
 └── project/
     ├── direction.md       Audience, goals and creative direction
     ├── production.md      Milestones, responsibilities and constraints

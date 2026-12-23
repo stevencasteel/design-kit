@@ -13,17 +13,17 @@ See [named image prompts](../prompts/README.md) for reusable templates and backg
 | 4K, 8K or transparent finals | NB3 in Google AI Studio |
 | The owner is away from their Mac and 2K is sufficient | Cloud NB3 in Antigravity |
 
-For side-by-side comparisons, give both models identical prompts and references. The owner picks.
+For side-by-side comparisons, give both models identical prompts and references. The director can choose within delegated authority. Honor any choice the owner has reserved.
 
 ## Coordinate on GitHub
 
-Use one issue per batch. Read the latest comments and claim the asset before starting. Without issue access, leave a handoff on your branch and confirm ownership with the lead before rendering.
+When authorized, keep the batch issue text-only. Use separate task and asset review threads as described in [Agent Kit](https://github.com/stevencasteel/agent-kit/blob/main/guides/github.md). Read the latest comments and claim the asset before starting. Without issue access, leave a handoff on your branch and confirm ownership with the lead before rendering.
 
 - **Lead** assigns asset IDs, owners, dimensions, background, intended use and acceptance checks.
 - **Cloud agents** prepare prompts, ordered references and layout guides, then review results on separate branches. Link inputs and proofs at specific commits.
 - **One local operator** drives the owner’s authorized Chrome session for ChatGPT and AI Studio. Limit local agents to three including the lead. Run up to two renders concurrently, only one for 8K. Use and close only your own tabs.
 
-Post updates in this format, including the draft PR and in-context preview when ready.
+Link the draft PR and asset review thread when ready. Keep previews in the asset thread.
 
 ```text
 Asset ID | owner | claimed / rendering / blocked / review / approved | branch + commit | links | next action

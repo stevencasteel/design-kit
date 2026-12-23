@@ -6,7 +6,7 @@ A field guide for reviewing games, interfaces and visual work with an AI agent. 
 
 ## Use it in a project
 
-Paste this [starting prompt](starting-prompt.txt) into the project chat.
+For both Design Kit and Agent Kit, follow the [combined installer](https://github.com/stevencasteel/agent-kit/blob/main/INSTALL.md). For Design Kit alone, paste this [starting prompt](starting-prompt.txt) into the project chat.
 
 > Follow https://github.com/stevencasteel/design-kit/blob/main/INSTALL.md
 
