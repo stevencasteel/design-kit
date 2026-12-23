@@ -1,0 +1,161 @@
+{
+  "research": {
+    "publications": {
+      "path": "research/publications.jsonl",
+      "count": 63,
+      "status": {
+        "open": 60,
+        "restricted": 3
+      }
+    },
+    "youtube": {
+      "path": "research/youtube.jsonl",
+      "count": 84,
+      "status": {
+        "reviewed": 45,
+        "partial": 21,
+        "compilation": 12,
+        "unreviewed": 6
+      }
+    },
+    "web": {
+      "path": "research/web.jsonl",
+      "count": 49,
+      "status": {
+        "open": 46,
+        "alternate_found": 3
+      }
+    },
+    "leads": {
+      "path": "research/leads.jsonl",
+      "count": 62,
+      "status": {
+        "partial": 53,
+        "inaccessible": 9
+      }
+    }
+  },
+  "schema_version": 1,
+  "start": "START.md",
+  "format": "UTF-8 JSON Lines",
+  "rule_key": "id",
+  "source_key": "source_id",
+  "join": "rule.source_ids[] -> source.source_id",
+  "sources": "data/sources.jsonl",
+  "rule_count": 325,
+  "source_count": 503,
+  "source_access": {
+    "full": 412,
+    "partial": 61,
+    "inaccessible": 30
+  },
+  "disciplines": [
+    {
+      "id": "01",
+      "title": "Color, value, composition and graphic design",
+      "guide": "guides/01.md",
+      "rules": "data/01.jsonl",
+      "count": 26
+    },
+    {
+      "id": "02",
+      "title": "Character, creature and crowd design",
+      "guide": "guides/02.md",
+      "rules": "data/02.jsonl",
+      "count": 24
+    },
+    {
+      "id": "03",
+      "title": "Animation and motion",
+      "guide": "guides/03.md",
+      "rules": "data/03.jsonl",
+      "count": 28
+    },
+    {
+      "id": "04",
+      "title": "Controls, game feel and camera",
+      "guide": "guides/04.md",
+      "rules": "data/04.jsonl",
+      "count": 27
+    },
+    {
+      "id": "05",
+      "title": "Environments, architecture and worldbuilding",
+      "guide": "guides/05.md",
+      "rules": "data/05.jsonl",
+      "count": 28
+    },
+    {
+      "id": "06",
+      "title": "Lighting, rendering and materials",
+      "guide": "guides/06.md",
+      "rules": "data/06.jsonl",
+      "count": 26
+    },
+    {
+      "id": "07",
+      "title": "Visual effects and combat readability",
+      "guide": "guides/07.md",
+      "rules": "data/07.jsonl",
+      "count": 25
+    },
+    {
+      "id": "08",
+      "title": "Interface, typography and accessibility",
+      "guide": "guides/08.md",
+      "rules": "data/08.jsonl",
+      "count": 30
+    },
+    {
+      "id": "09",
+      "title": "Level design, guidance and pacing",
+      "guide": "guides/09.md",
+      "rules": "data/09.jsonl",
+      "count": 29
+    },
+    {
+      "id": "10",
+      "title": "Sound, music and feedback",
+      "guide": "guides/10.md",
+      "rules": "data/10.jsonl",
+      "count": 26
+    },
+    {
+      "id": "11",
+      "title": "Gameplay systems, player motivation and narrative",
+      "guide": "guides/11.md",
+      "rules": "data/11.jsonl",
+      "count": 28
+    },
+    {
+      "id": "12",
+      "title": "Performance, reliability and persistence",
+      "guide": "guides/12.md",
+      "rules": "data/12.jsonl",
+      "count": 28
+    }
+  ],
+  "references": [
+    {
+      "title": "When the obvious fix could make things worse",
+      "path": "reference/connections.md"
+    },
+    {
+      "title": "Source notes and corrections",
+      "path": "reference/evidence.md"
+    },
+    {
+      "title": "Image generation",
+      "path": "reference/images.md"
+    },
+    {
+      "title": "The layout field guide",
+      "path": "reference/layout.md"
+    },
+    {
+      "title": "Theme Park Visual Design",
+      "path": "reference/places.md"
+    }
+  ],
+  "fields": "data/README.md"
+}
