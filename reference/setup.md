@@ -16,15 +16,11 @@ your-project/
 
 Choose one update method per kit. Run setup commands from the project root. If the destination already exists, inspect it and preserve any local work before changing how it is managed.
 
-## Latest at session start
+## Check for updates every 24 hours
 
-For projects that want current guidance without update branches, add `/kits/design-kit/` to the project's `.gitignore`. Commit that ignore rule and the startup instructions with the project. Each workspace gets a separate local copy. Merge the following into the project's existing `AGENTS.md` or equivalent.
+Follow [INSTALL.md](../INSTALL.md) for a local copy without update branches. Before starting each task, even in an ongoing chat, one agent runs the project’s refresh helper. Each checkout shares one timestamp across sessions. A successful check skips further network requests for 24 hours. Offline attempts leave the last successful timestamp intact.
 
-> At session start, have one agent refresh Design Kit before anyone reads it. If the folder is missing, run `git clone --branch main https://github.com/stevencasteel/design-kit.git kits/design-kit`. For an existing copy, confirm it is a separate checkout of that repository on main with a clean working tree and no local commits ahead of upstream. Then run `git -C kits/design-kit pull --ff-only origin main`. If offline, use the last available copy and note that freshness is unconfirmed. If the checkout is unexpected, diverged or locally edited, preserve it and flag the problem. Never reset it. If no copy is available, report that the kit is unavailable.
->
-> For design reviews, read the project's own brief and applicable overrides, then `kits/design-kit/START.md`. Use the same revision throughout the review. Record `git -C kits/design-kit rev-parse HEAD` with findings when reproducibility matters.
-
-This depends on the agent reading the startup instructions and having network access. A fresh project clone contains the instructions. The kit arrives when the agent performs the first refresh. To try it manually, run the same clone command once and the pull command on later visits.
+Commit the ignore rule, helper and instructions with the project. A fresh checkout downloads the kit the first time an agent runs the helper. This depends on the agent following the instructions.
 
 ## Pin a shared version and review updates
 
