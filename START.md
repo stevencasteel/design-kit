@@ -1,10 +1,10 @@
 # Design review
 
-**For the project owner** · Drop the whole `design-kit` folder into the project. Tell the agent:
+**For the project owner** · Follow [project setup](reference/setup.md) or point the agent to an existing checkout. Adjust the path to match its location.
 
-> Read design-kit/START.md and see what needs work here.
+> Read kits/design-kit/START.md and see what needs work here.
 
-That asks for a review. To authorize changes, add **“Fix the highest-impact issues you can verify.”** To narrow it, name a screen, scene, interaction or milestone. No installation or changes to existing agent instructions are required.
+That asks for a review. To authorize changes, add **“Fix the highest-impact issues you can verify.”** To narrow it, name a screen, scene, interaction or milestone. A one-time review needs no installation or changes to existing agent instructions.
 
 ## For the reviewing agent
 

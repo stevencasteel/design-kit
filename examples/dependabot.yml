@@ -1,0 +1,8 @@
+# Optional. Merge into the consuming project's .github/dependabot.yml.
+# This checks all submodules declared in its root .gitmodules.
+version: 2
+updates:
+  - package-ecosystem: "gitsubmodule"
+    directory: "/"
+    schedule:
+      interval: "daily" # Monday through Friday

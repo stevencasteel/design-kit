@@ -155,6 +155,10 @@
     {
       "title": "Theme Park Visual Design",
       "path": "reference/places.md"
+    },
+    {
+      "title": "Using Design Kit in a project",
+      "path": "reference/setup.md"
     }
   ],
   "fields": "data/README.md"

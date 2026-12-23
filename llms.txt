@@ -3,6 +3,7 @@
 > Review only the requested scope. Use the following files relative to this repository root. For reproducible extraction, pin all reads to one Git commit.
 
 - [Workflow](START.md) — review and implementation boundaries.
+- [Prompts](PROMPTS.md) — named image templates and backgrounds.
 - [Index](manifest.json) — paths, record counts, stable keys, research queues.
 - [Data contract](data/README.md) — UTF-8 JSON Lines, one record per line.
 - [Evidence notes](reference/evidence.md) — corrections, source limitations and alternatives.

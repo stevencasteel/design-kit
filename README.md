@@ -6,11 +6,17 @@ A field guide for reviewing games, interfaces and visual work with an AI agent. 
 
 ## Use it in a project
 
-Copy the repository into a folder named `design-kit` inside your project. Leave out its nested `.git` directory when copying. For an occasional review, just point your agent to this repository. No dependencies are required to read the guides.
+Paste this [starting prompt](starting-prompt.txt) into the project chat.
 
-> Read design-kit/START.md and see what needs work here.
+> Follow https://github.com/stevencasteel/design-kit/blob/main/INSTALL.md
 
-That requests findings. To authorize an implementation pass, add “Fix the highest-impact issues you can verify.” The agent should identify what already works, connect each finding to an observed symptom and say which checks still require playtesting or hardware.
+By default, the agent sets up Design Kit, then reviews the project and reports findings. Add “Review only” to skip setup or “Install only” to skip the review. To authorize fixes, add “Fix the highest-impact issues you can verify.”
+
+See [project setup](reference/setup.md) for update options.
+
+## Prompts
+
+Browse the [prompt guide](PROMPTS.md) or ask by name. Try “Use Toy Aisle Emblem with Cutout Gray for a bicycle repair shop called Spoke Works.”
 
 ## Pick a discipline
 

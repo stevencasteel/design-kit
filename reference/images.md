@@ -2,6 +2,8 @@
 
 Use this workflow only for authorized asset work. These are production preferences from earlier projects. Confirm availability and project-specific settings. Keep prompts and references private unless cleared for sharing.
 
+See [named image prompts](../prompts/README.md) for reusable templates and background settings.
+
 ## Choose the tool
 
 | Job | First choice |

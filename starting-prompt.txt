@@ -1,1 +1,1 @@
-Consult https://github.com/stevencasteel/design-kit. Read START.md, evaluate this project against the relevant design disciplines, and identify what needs improvement.
+Follow https://github.com/stevencasteel/design-kit/blob/main/INSTALL.md
