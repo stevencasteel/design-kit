@@ -18,6 +18,10 @@ See [project setup](reference/setup.md) for update options.
 
 Browse the [prompt guide](PROMPTS.md) or ask by name. Try “Use Toy Aisle Emblem with Cutout Gray for a bicycle repair shop called Spoke Works.”
 
+## Build it: picture to photoreal, playable 3D
+
+The [production pipeline](reference/pipeline.md) turns approved pictures into real-time characters and scenes, with working examples, measurements and tools for the [floor grid](tools/pipeline/plane.py), the [cell comparison](tools/pipeline/diff.py) and the [material sheet](tools/pipeline/sheet.py). Say “Follow the pipeline in Design Kit for [CHARACTER OR SCENE].”
+
 ## Pick a discipline
 
 | Art and presentation | Play and interaction |
@@ -29,7 +33,7 @@ Browse the [prompt guide](PROMPTS.md) or ask by name. Try “Use Toy Aisle Emble
 | [06 · Lighting and materials](guides/06.md) | [11 · Systems and narrative](guides/11.md) |
 | [07 · Visual effects](guides/07.md) | [12 · Performance and reliability](guides/12.md) |
 
-For problems that span disciplines, use the [comparison tests](reference/connections.md). Additional references cover [layout and spacing](reference/layout.md), [theme park design](reference/places.md), [image production](reference/images.md), [Tripo 3D models](reference/tripo.md) and [evidence limits](reference/evidence.md).
+For problems that span disciplines, use the [comparison tests](reference/connections.md). Additional references cover [layout and spacing](reference/layout.md), [theme park design](reference/places.md), [image production](reference/images.md), [Tripo 3D models](reference/tripo.md), [picture to playable 3D](reference/pipeline.md), [playable puppets](reference/puppets.md) and [evidence limits](reference/evidence.md).
 
 ## Retrieve a specific rule
 

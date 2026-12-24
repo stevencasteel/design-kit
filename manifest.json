@@ -153,8 +153,16 @@
       "path": "reference/layout.md"
     },
     {
+      "title": "From picture to photoreal, playable 3D",
+      "path": "reference/pipeline.md"
+    },
+    {
       "title": "Theme Park Visual Design",
       "path": "reference/places.md"
+    },
+    {
+      "title": "From a photographed puppet to a playable character",
+      "path": "reference/puppets.md"
     },
     {
       "title": "Using Design Kit in a project",

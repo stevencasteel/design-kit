@@ -1,0 +1,22 @@
+{
+  "color": "sheets/color.jpg",
+  "height": "sheets/height.jpg",
+  "roughness": "sheets/roughness.jpg",
+  "out": "maps",
+  "columns": 4,
+  "size": 1024,
+  "squares": [
+    { "name": "legs", "relief": 1.8, "rough": 0.5, "spread": 1.0, "scratched": true },
+    { "name": "knees", "relief": 0.7, "rough": 0.52 },
+    { "name": "hood", "relief": 1.1, "rough": 0.68 },
+    { "name": "thimble", "even": 1.0, "relief": 0.75, "rough": 0.46, "spread": 1.0, "metal": 0.85, "gain": 0.8 },
+    { "name": "metal", "even": 1.0, "relief": 0.8, "rough": 0.4, "spread": 1.0, "metal": 0.95, "scratched": true },
+    { "name": "silk", "relief": 0.8, "rough": 0.82 },
+    { "name": "matted", "relief": 2.4, "rough": 0.92 },
+    { "name": "horn", "even": 0, "rough": 0.33 },
+    { "name": "bone", "relief": 1.6, "rough": 0.46 },
+    { "name": "pins", "even": 1.0, "rough": 0.34, "metal": 0.95, "scratched": true },
+    { "name": "peg", "relief": 2.2, "rough": 0.72 },
+    { "name": "eye", "relief": 0, "rough": 0.08 }
+  ]
+}

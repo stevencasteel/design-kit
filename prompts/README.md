@@ -10,6 +10,8 @@ Ask for a template by name. For example, “Use **Toy Aisle Emblem** for Driftwo
 | [Signature Spell](images/signature-spell.md) | Dramatic casting pose with a signature effect, readable recoil and a distinct attitude. |
 | [Standing Sprite](images/standing-sprite.md) | One idle pose from an approved design. |
 | [Creature Concept](images/creature-concept.md) | A readable enemy with a distinctive action. |
+| [Handmade Character Sheet](images/character-sheet.md) | Three matching views with real materials, to build a 3D model from. |
+| [Material Sheet](images/material-sheet.md) | All textures of one character on one picture, then its height and roughness. |
 | [Cutout Gray](images/cutout-gray.md) | Reusable opaque background for isolated assets. |
 
 Read only the requested template and its selected background. Fill bracketed fields from the brief. Return the finished prompt without headings or drafting notes. Preserve exact spelling. When the request is for prompts, stop there. For authorized renders, follow [image production](../reference/images.md).

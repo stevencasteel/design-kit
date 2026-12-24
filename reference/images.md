@@ -15,6 +15,8 @@ See [named image prompts](../prompts/README.md) for reusable templates and backg
 
 For side-by-side comparisons, give both models identical prompts and references. The director can choose within delegated authority. Honor any choice the owner has reserved.
 
+For PBR maps, paint all materials of one character on a single sheet and turn that sheet into height and roughness. Separate pictures per map did not line up. See [the pipeline](pipeline.md), step 4.
+
 ## Coordinate on GitHub
 
 When authorized, keep the batch issue text-only. Use separate task and asset review threads as described in [Agent Kit](https://github.com/stevencasteel/agent-kit/blob/main/guides/github.md). Read the latest comments and claim the asset before starting. Without issue access, leave a handoff on your branch and confirm ownership with the lead before rendering.
