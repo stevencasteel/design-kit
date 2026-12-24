@@ -71,7 +71,8 @@ def index():
         if p.parent.name == "guides":
             seen.update(re.findall(r"RULE-\d{2}-\d{3}", text))
     require(seen == rules.keys(), f"Guide index mismatch: {seen ^ rules.keys()}")
-    generated, research = render(records, require)
+    historical = json.loads(read("research/historical-leads.json"))
+    generated, research = render(records, require, sources, historical)
     manifest = dict(research=research, schema_version=1, start="START.md", format="UTF-8 JSON Lines",
                     rule_key="id", source_key="source_id", join="rule.source_ids[] -> source.source_id",
                     sources="data/sources.jsonl", rule_count=len(rules), source_count=len(sources),

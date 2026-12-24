@@ -3,10 +3,23 @@ from collections import Counter
 import re
 
 
-def render(records, require):
+def render(records, require, sources, historical):
+    def ids(values, location):
+        require(isinstance(values, list) and all(isinstance(v, str) and v.strip() for v in values),
+                f"{location}: expected an array of nonempty ID strings")
+        require(len(values) == len(set(values)), f"{location}: duplicate linked ID")
+        return values
+
     def load(file):
         rows = list(records("research/" + file + ".jsonl"))
         key = "lead_id" if file == "leads" else "id"
+        for row in rows:
+            require(isinstance(row.get(key), str) and row[key].strip(), f"{file}: invalid {key}")
+            field = "source_ids" if file in ("youtube", "leads") else "lead_ids"
+            links = ids(row.get(field), f"{file} {row[key]} {field}")
+            if field == "source_ids":
+                for source in links:
+                    require(source in sources, f"{file} {row[key]}: unknown source {source}")
         require(len({r[key] for r in rows}) == len(rows), "Duplicate IDs in " + file)
         return rows
 
@@ -20,6 +33,20 @@ def render(records, require):
         return "["+cell(title)+"]("+url.replace("(","%28").replace(")","%29")+")"
 
     books, videos, web, leads = [load(f) for f in ("publications","youtube","web","leads")]
+    lead_ids = {row["lead_id"] for row in leads}
+    require(isinstance(historical, dict), "historical-leads.json: expected an object")
+    exceptions = set()
+    for lead, entries in historical.items():
+        require(entries, f"Empty historical entry for {lead}")
+        for entry in ids(entries, f"historical-leads.json {lead}"):
+            exceptions.add((lead, entry))
+    for row in books + web:
+        for lead in row["lead_ids"]:
+            if lead not in lead_ids:
+                pair = (lead, row["id"])
+                require(pair in exceptions, f"{row['id']}: unknown lead {lead}")
+                exceptions.remove(pair)
+    require(not exceptions, f"Remove stale historical lead links: {sorted(exceptions)}")
     b = ["# Books and documents", "[All queues](README.md) · [Editable records](publications.jsonl)",
          "Read by priority. Access describes the original research pass. Open items still need a direct reading or a distillation of the missing material. Restricted items are tracked for scope only. Use public documentation and keep confidential material out of the repository. Full records include editions, substitutes and specific questions."]
     for rank in ["high","medium","low"]:
