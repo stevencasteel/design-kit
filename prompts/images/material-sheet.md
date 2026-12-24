@@ -1,6 +1,6 @@
 # Material Sheet
 
-All materials of one character on a single picture, then the same sheet as height and as roughness. Adapted from the Weaver in Silk: [color](https://github.com/TmTvrn/silk/blob/8355987/assets/weaver-puppet/textures/prompt-1-color-v2-seamless.txt), [height](https://github.com/TmTvrn/silk/blob/8355987/assets/weaver-puppet/textures/prompt-2-height.txt), [roughness](https://github.com/TmTvrn/silk/blob/8355987/assets/weaver-puppet/textures/prompt-3-roughness.txt). See [the pipeline](../../reference/pipeline.md), step 4.
+All materials of one character on a single picture, then the same sheet as height and as roughness. Adapted from the Weaver in Silk: [color](https://github.com/TmTvrn/silk/blob/5305d79/assets/weaver-puppet/textures/prompt-1-color-v2-seamless.txt), [height](https://github.com/TmTvrn/silk/blob/5305d79/assets/weaver-puppet/textures/prompt-2-height.txt), [roughness](https://github.com/TmTvrn/silk/blob/5305d79/assets/weaver-puppet/textures/prompt-3-roughness.txt). See [the pipeline](../../reference/pipeline.md), step 4.
 
 Nano Banana, 4:3, 8K, opaque. Each prompt in a fresh chat. Finish and check the color sheet before the other two.
 

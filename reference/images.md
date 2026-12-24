@@ -2,7 +2,7 @@
 
 Use this workflow only for authorized asset work. These are production preferences from earlier projects. Confirm availability and project-specific settings. Keep prompts and references private unless cleared for sharing.
 
-See [named image prompts](../prompts/README.md) for reusable templates and background settings. For a 3D model, follow the [Tripo workflow](tripo.md).
+See [named image prompts](../prompts/README.md) for reusable templates and background settings. For a generated 3D model, follow the [Tripo workflow](tripo.md). For a character that acts, see [playable puppets](puppets.md).
 
 ## Choose the tool
 
@@ -34,7 +34,7 @@ Asset ID | owner | claimed / rendering / blocked / review / approved | branch + 
 ## Generate and verify
 
 - Give each reference one job. Attach in order. Show placement with a blockout. For edits, use a marked copy and clean crop. Change one thing per pass.
-- **AI Studio** resets each chat. Confirm NB3, search off, Medium thinking, ratio, resolution, background and output mode. Save the private chat URL. Recover lost results from the library.
+- **AI Studio** resets each chat. Confirm NB3, search off, Medium thinking, ratio, resolution, background and output mode. For 4K and 8K jobs, look after two minutes, then every minute. Download as soon as it is ready. Save the private chat URL. Recover lost results from the library.
 - **ChatGPT** gets a fresh chat per picture. Clear drafts, attach identity first when relevant and send one paragraph.
 - **Antigravity** requires checking actual cloud execution and output size.
 - Stop and report quota, sign-in, terms, upgrade or billing prompts. Never accept terms or pay. One run per image per selected tool. The owner approves retries and replacements.
