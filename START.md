@@ -6,6 +6,8 @@
 
 That asks for a review. To authorize changes, add **“Fix the highest-impact issues you can verify.”** To narrow it, name a screen, scene, interaction or milestone. A one-time review needs no installation or changes to existing agent instructions.
 
+**Building instead of reviewing?** To turn approved pictures into playable 3D characters or scenes, follow the [production pipeline](reference/pipeline.md).
+
 ## For the reviewing agent
 
 **Out of scope: accessibility and mobile.** Do not audit, test, report or fix either unless the user asks for it directly. This includes WCAG, screen readers, reduced motion, caption settings, color-vision simulation, touch targets and phone layouts. Spend that time on the main experience on its primary platform.

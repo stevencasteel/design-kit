@@ -7,6 +7,8 @@ A pipeline for turning approved pictures into real-time characters and scenes. I
 
 Still open: a whole 3D scene at that quality. Silk's spider fights in front of a drawn wall, and Blockhead's scenes still look cleaner than their pictures.
 
+The three Python tools need `pip install pillow numpy`. Run them from the kit’s root, or use the full path to the script.
+
 **The order that works:** picture → camera → shape → material sheet → light → motion → compare → play. A later step cannot repair an earlier one.
 
 | Step | Finished when |
