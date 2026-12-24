@@ -2,7 +2,7 @@
 
 [Books and documents](BOOKS.md) · [YouTube](YOUTUBE.md) · [Source catalog](../data/sources.jsonl) · [Public alternatives](../reference/evidence.md)
 
-The queues overlap. One talk can have a publication entry, a video, a failed link and a research lead. Count distinct works before allocating research time. These files record prior access, not a live availability check.
+The queues overlap. One talk can have a publication entry, a video, a failed link and a research lead. Count distinct works before allocating research time. These files record prior access, not a live availability check. Skip accessibility and mobile topics unless the user asks for them.
 
 | Queue | Editable file | What to do |
 |---|---|---|

@@ -23,7 +23,7 @@ Browse the [prompt guide](PROMPTS.md) or ask by name. Try “Use Toy Aisle Emble
 | Art and presentation | Play and interaction |
 |---|---|
 | [01 · Color, value and composition](guides/01.md) | [04 · Controls, feel and camera](guides/04.md) |
-| [02 · Characters and creatures](guides/02.md) | [08 · Interface and accessibility](guides/08.md) |
+| [02 · Characters and creatures](guides/02.md) | [08 · Interface and typography](guides/08.md) |
 | [03 · Animation](guides/03.md) | [09 · Level design and pacing](guides/09.md) |
 | [05 · Environments](guides/05.md) | [10 · Sound and music](guides/10.md) |
 | [06 · Lighting and materials](guides/06.md) | [11 · Systems and narrative](guides/11.md) |

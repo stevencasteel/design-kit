@@ -1,6 +1,6 @@
 # Design Kit
 
-> Review only the requested scope. Use the following files relative to this repository root. For reproducible extraction, pin all reads to one Git commit.
+> Review only the requested scope. Skip accessibility and mobile checks unless the user asks for them. Use the following files relative to this repository root. For reproducible extraction, pin all reads to one Git commit.
 
 - [Workflow](START.md) — review and implementation boundaries.
 - [Prompts](PROMPTS.md) — named image templates and backgrounds.

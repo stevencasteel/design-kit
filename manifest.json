@@ -42,7 +42,7 @@
   "source_key": "source_id",
   "join": "rule.source_ids[] -> source.source_id",
   "sources": "data/sources.jsonl",
-  "rule_count": 325,
+  "rule_count": 307,
   "source_count": 503,
   "source_access": {
     "full": 412,
@@ -55,7 +55,7 @@
       "title": "Color, value, composition and graphic design",
       "guide": "guides/01.md",
       "rules": "data/01.jsonl",
-      "count": 26
+      "count": 24
     },
     {
       "id": "02",
@@ -69,14 +69,14 @@
       "title": "Animation and motion",
       "guide": "guides/03.md",
       "rules": "data/03.jsonl",
-      "count": 28
+      "count": 27
     },
     {
       "id": "04",
       "title": "Controls, game feel and camera",
       "guide": "guides/04.md",
       "rules": "data/04.jsonl",
-      "count": 27
+      "count": 26
     },
     {
       "id": "05",
@@ -97,14 +97,14 @@
       "title": "Visual effects and combat readability",
       "guide": "guides/07.md",
       "rules": "data/07.jsonl",
-      "count": 25
+      "count": 24
     },
     {
       "id": "08",
-      "title": "Interface, typography and accessibility",
+      "title": "Interface and typography",
       "guide": "guides/08.md",
       "rules": "data/08.jsonl",
-      "count": 30
+      "count": 22
     },
     {
       "id": "09",
@@ -118,7 +118,7 @@
       "title": "Sound, music and feedback",
       "guide": "guides/10.md",
       "rules": "data/10.jsonl",
-      "count": 26
+      "count": 23
     },
     {
       "id": "11",
@@ -132,7 +132,7 @@
       "title": "Performance, reliability and persistence",
       "guide": "guides/12.md",
       "rules": "data/12.jsonl",
-      "count": 28
+      "count": 26
     }
   ],
   "references": [

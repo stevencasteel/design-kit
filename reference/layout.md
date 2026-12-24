@@ -4,9 +4,9 @@ Give related things less space than unrelated things. When the window shrinks, k
 
 ## Start with the task
 
-Identify the main action, the content it acts on and the context needed to finish. Sketch the narrowest useful arrangement first. Add a pane only when seeing both parts at once saves work.
+Identify the main action, the content it acts on and the context needed to finish. Sketch the arrangement at the primary window size first. Add a pane only when seeing both parts at once saves work.
 
-| User intent | Start narrow | Spend extra width on |
+| User intent | When space is tight | Spend extra width on |
 |---|---|---|
 | Read a guide | One text column with a contents link | A persistent index and quiet margins |
 | Browse peers | One item per row | More columns, with a minimum useful item width |
@@ -14,7 +14,7 @@ Identify the main action, the content it acts on and the context needed to finis
 | Edit with context | Editor above comments or a sheet | A supporting pane beside the editor |
 | Confirm a brief action | Temporary surface with a clear exit | Keep the underlying task visible |
 
-**Decision order.** Follow the user’s constraints, the host product’s established components and the target platform’s conventions. Use the house defaults below for unresolved web decisions. Map by purpose first. An existing compact button can keep its own padding. Preserve its interaction area.
+**Decision order.** Follow the user’s constraints, the host product’s established components and the target platform’s conventions. Use the house defaults below for unresolved web decisions. Map by purpose first. An existing compact button can keep its own padding.
 
 **Scope.** This is an independent synthesis of the six guides in the [source post](https://x.com/jackluos3lpo/status/2135264321584128336), with selected implementation references. The first four sections give optional web defaults. Use the host project’s existing scale where possible. The six vendor sections document their own conventions. Native points, Android dp and CSS px belong to different coordinate systems.
 
@@ -39,7 +39,7 @@ Use a 4 px step for small adjustments and an 8 px rhythm for groups. Name the re
 
 **Build a button.** Center a 20 px glyph in a 24 px slot. Measure the 8 px gap from the slot to the label. With 12 px above and below the slot the control is at least 48 px tall. Allow multiline labels to increase its height. If the glyph looks off-center, shift its artwork 2 px inside the slot while keeping label starts aligned.
 
-**Tune density.** For a dense table change row padding from 12 to 8 before shrinking type. Retain control targets and section breaks. When two groups blur together, increase the space between them one step before adding a border.
+**Tune density.** For a dense table change row padding from 12 to 8 before shrinking type. Retain section breaks. When two groups blur together, increase the space between them one step before adding a border.
 
 ## Fit the window
 
@@ -57,7 +57,7 @@ Center the inner grid at a maximum of 1168 px. Cap prose at 68ch. Tables may use
 
 **Choose the switch.** A 960 px window leaves 896 px after insets. The index gets 212 px and the article 668 px. If translated navigation needs more room, collapse it earlier. For a different two-pane task, add both panes’ minimum usable widths, their gap and outer insets to find the threshold.
 
-**Size a feed.** With 16 px gaps and a 240 px minimum card, 744 px of inner space fits two cards. Three need 752 px. Below 240 let a single card shrink to fit. Keep keyboard and visual order aligned.
+**Size a feed.** With 16 px gaps and a 240 px minimum card, 744 px of inner space fits two cards. Three need 752 px.
 
 ## Implement and verify
 
@@ -69,7 +69,6 @@ The following JSON is the house web profile. Values are CSS pixels except column
   "space": {"flush":0,"optical":2,"caption":4,"iconLabel":8,"row":12,"inset":16,"group":24,"region":32,"section":48,"chapter":64},
   "maxInner": 1168,
   "proseCh": 68,
-  "minControl": 44,
   "gap": 16,
   "layouts": [
     {"min":0,"inset":16,"columns":4,"indexSpan":0,"articleSpan":4},
@@ -79,7 +78,7 @@ The following JSON is the house web profile. Values are CSS pixels except column
 }
 ```
 
-Use this CSS for the outer reading layout. Place the contents and article directly inside the grid. Use a disclosure for the small-screen contents. The host must supply the viewport or container width.
+Use this CSS for the outer reading layout. Place the contents and article directly inside the grid. Use a disclosure for the contents in narrow windows. The host must supply the viewport or container width.
 
 ```css
 .host { container-type: inline-size }
@@ -106,26 +105,24 @@ Use this CSS for the outer reading layout. Place the contents and article direct
 
 ### Acceptance checks
 
-1. At 320, 599, 600, 959, 960 and 1440 CSS px, verify page edges, track sums and wrapping. Confine necessary horizontal scrolling to labeled data regions.
-2. Double the text size and try long translations, right-to-left content, empty results and a validation error. Keep actions visible and messages next to their fields.
-3. Resize with a record open. Preserve selection, draft, scroll position and reachable Back navigation. Move focus to a sensible visible control if its previous owner disappears.
-4. Tab through the result. Check visible focus, logical order, a 44 × 44 CSS px minimum for standalone web controls and sufficient clearance around adjacent targets.
-5. Report the chosen pattern, token changes, switch rationale, widths tested and any remaining exceptions. Distinguish observed results from proposed checks.
+1. At 959, 960 and 1440 CSS px, plus the smallest supported desktop window, verify page edges, track sums and wrapping. Confine necessary horizontal scrolling to labeled data regions.
+2. Try long content, supported translations, empty results and a validation error. Keep actions visible and messages next to their fields.
+3. Resize with a record open. Preserve selection, draft, scroll position and reachable Back navigation.
+4. Report the chosen pattern, token changes, switch rationale, widths tested and any remaining exceptions. Distinguish observed results from proposed checks.
 
 ## Apple · Layout
 
 [Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/layout) · [Structured source](https://developer.apple.com/tutorials/data/design/human-interface-guidelines/layout.json)
 
-Order by priority in local reading direction. Align peers, indent children, space groups apart and disclose options progressively. Use system materials and scroll edges to distinguish controls. Extend backgrounds beneath bars, preserving aspect ratio. Respect safe areas and readable-width guides.
+Order by priority in local reading direction. Align peers, indent children, space groups apart and disclose options progressively. Use system materials and scroll edges to distinguish controls. Extend backgrounds beneath bars, preserving aspect ratio. Respect readable-width guides.
 
-iOS and iPadOS classify each axis independently as compact or regular. Test all four pairs across resizing, multitasking, zoom, external displays, translations and Dynamic Type. Stack views and grow rows as text expands. Preserve actions across menu, tab and sidebar transitions.
+Preserve actions across menu, tab and sidebar transitions.
 
 | Platform | Native guidance |
 |---|---|
 | macOS | Avoid camera housing and vulnerable bottom edges for essentials. |
 | tvOS | Inset primary content 80 pt horizontally and 60 pt vertically per edge. Allow focus enlargement, extra title clearance and symmetrical edge previews. |
 | visionOS | Support resizing, center wide layouts, inset inline models, use adjacent windows for supporting material and ornaments for controls. Allow ≥60 pt between button centers. |
-| watchOS | Prefer full-width labels. Allow three glyphs per row or two short labels without scrolling. Enable rotation for shared views. |
 
 **tvOS grids only** · Allow 40 pt horizontal gaps and ≥100 pt vertical gaps.
 
@@ -145,7 +142,7 @@ iOS and iPadOS classify each axis independently as compact or regular. Test all 
 | Large, 1200 to below 1600 | Reassess item size and count | Both panes | Check contextual content still fits |
 | Extra-large, 1600 and up | Reassess item size and count | Both panes | Check contextual content still fits |
 
-Measure the live app window after rotation, resizing, split-screen changes or folding. Android classifies height independently as compact below 480 dp, medium from 480 to below 900 dp and expanded from 900 dp. A wide, shallow window can still make two panes impractical. These are [Android window classes](https://developer.android.com/develop/ui/compose/layouts/adaptive/use-window-size-classes) in density-independent pixels. Choose web thresholds by testing the content in CSS pixels.
+Measure the live app window after resizing. A wide, shallow window can still make two panes impractical. The table uses [Android window classes](https://developer.android.com/develop/ui/compose/layouts/adaptive/use-window-size-classes) in density-independent pixels. Choose web thresholds by testing the content in CSS pixels.
 
 - **Feed** fits browsing peers such as photos. Keep related items close and similarly sized. Reserve larger spans for priority items. Reflow in meaningful reading order. In [Google’s Compose example](https://developer.android.com/develop/ui/compose/layouts/adaptive/canonical-layouts), each column needs at least 180 dp. Treat that as an example.
 - **List–detail** fits picking a record to inspect. In one pane, open the record and offer Back. In two, mark the selected row and update its neighbor. With nothing selected, show the list and use a placeholder for any visible second pane. On collapse, keep the open record or restore the list for a selection-only task. Preserve per-record scroll and read status. At medium widths, a bottom bar or temporary rail frees space for browsing.
@@ -155,7 +152,7 @@ Measure the live app window after rotation, resizing, split-screen changes or fo
 
 [Fluent 2 · Layout](https://fluent2.microsoft.design/layout) uses proximity to group controls. Repeat gaps for peers. Isolate the priority action. Adapt spacing at component, pattern and page levels.
 
-### Spacing and touch
+### Spacing
 
 Measure between bounding boxes. The base is 4. Optical corrections of 2, 6 and 10 accommodate built-in icon padding. Center uneven icons in equal slots and align text starts.
 
@@ -178,8 +175,6 @@ Measure between bounding boxes. The base is 4. Optical corrections of 2, 6 and 1
 | size480 | 48 |
 | size520 | 52 |
 | size560 | 56 |
-
-Fluent mobile touch minima are 44 × 44 px on web, 44 × 44 pt on iOS and 48 × 48 dp on Android.
 
 ### Grids and resizing
 

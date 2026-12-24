@@ -10,18 +10,18 @@ The original authority, evidence type and confidence are editorial labels from t
 
 | File | Discipline | Records |
 |---|---|---:|
-| [01](01.jsonl) | Color, value, composition and graphic design | 26 |
+| [01](01.jsonl) | Color, value, composition and graphic design | 24 |
 | [02](02.jsonl) | Character, creature and crowd design | 24 |
-| [03](03.jsonl) | Animation and motion | 28 |
-| [04](04.jsonl) | Controls, game feel and camera | 27 |
+| [03](03.jsonl) | Animation and motion | 27 |
+| [04](04.jsonl) | Controls, game feel and camera | 26 |
 | [05](05.jsonl) | Environments, architecture and worldbuilding | 28 |
 | [06](06.jsonl) | Lighting, rendering and materials | 26 |
-| [07](07.jsonl) | Visual effects and combat readability | 25 |
-| [08](08.jsonl) | Interface, typography and accessibility | 30 |
+| [07](07.jsonl) | Visual effects and combat readability | 24 |
+| [08](08.jsonl) | Interface and typography | 22 |
 | [09](09.jsonl) | Level design, guidance and pacing | 29 |
-| [10](10.jsonl) | Sound, music and feedback | 26 |
+| [10](10.jsonl) | Sound, music and feedback | 23 |
 | [11](11.jsonl) | Gameplay systems, player motivation and narrative | 28 |
-| [12](12.jsonl) | Performance, reliability and persistence | 28 |
+| [12](12.jsonl) | Performance, reliability and persistence | 26 |
 
 ## Field contract
 

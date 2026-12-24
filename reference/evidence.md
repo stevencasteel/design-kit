@@ -2,15 +2,14 @@
 
 The starting point is the supplied Game Design Knowledge Library, including its twelve discipline chapters, rule records and source catalog. The interface and theme park references come from the companion guides. The image workflow reflects production preferences. The cross-discipline tests and short guides are editorial synthesis.
 
-The 325 records retain the original IDs, applicability, diagnostic questions, adjustments, verification, exceptions, tradeoffs and source trails. Selected entries have scope corrections. Access labels and confidence describe the original research, not new verification. The 503 catalog entries include partial and inaccessible works. Distinct references may cover the same work. Research leads and named books are not evidence until the relevant material has been inspected.
+The 307 records retain the original IDs, applicability, diagnostic questions, adjustments, verification, exceptions, tradeoffs and source trails. Selected entries have scope corrections. Eighteen records focused on accessibility or mobile were removed, and related checks were trimmed from others. Do not reuse the retired IDs. Access labels and confidence describe the original research, not new verification. The 503 catalog entries include partial and inaccessible works. Distinct references may cover the same work. Research leads and named books are not evidence until the relevant material has been inspected.
 
 Use the short guides first. An engine recipe applies to that rendering path and version. A published default can still be optional. For a compliance or safety judgment check the original current criteria, all exceptions and a suitable test. The kit cannot certify a build. The deeper records flag partial evidence, platform claims, external analogies and individual production choices.
 
 ## What to check before automating edits
 
-- All source IDs cited by the 325 rules resolve in the 503-entry catalog. A working lookup confirms a catalog entry exists. It says little about how much of that source was read.
-- The library rates 318 rules high and 7 medium. Five high-confidence rules cite only sources labeled partial. Review RULE-04-021, RULE-04-023, RULE-09-017, RULE-10-026 and RULE-12-022 at the claim level. A partial source can fully support a specific finding. Record the precise passage that does.
-- The original RULE-08-016 groups a 44 CSS px web target with platform requirements. Keep 44 as a useful design default and distinguish [WCAG 2.2 AA, 2.5.8](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html) at 24 × 24 CSS px or its applicable exceptions, including spacing, from [AAA, 2.5.5](https://www.w3.org/WAI/WCAG22/Understanding/target-size-enhanced.html) at 44 × 44 CSS px with its own exceptions. A refinement agent should identify the applicable level before reporting a violation.
+- All source IDs cited by the 307 rules resolve in the 503-entry catalog. A working lookup confirms a catalog entry exists. It says little about how much of that source was read.
+- The library rates 300 remaining rules high and 7 medium. Five high-confidence rules cite only sources labeled partial. Review RULE-04-021, RULE-04-023, RULE-09-017, RULE-10-026 and RULE-12-022 at the claim level. A partial source can fully support a specific finding. Record the precise passage that does.
 - For proposed changes, request an observed symptom, a relevant rule and source passage, and a repeatable before-and-after check. Avoid making a change solely because a high-confidence rule matched a keyword.
 
 ## Public readings for reported gaps
