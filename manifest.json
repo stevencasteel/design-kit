@@ -159,6 +159,10 @@
     {
       "title": "Using Design Kit in a project",
       "path": "reference/setup.md"
+    },
+    {
+      "title": "Tripo · Reference image to 3D model",
+      "path": "reference/tripo.md"
     }
   ],
   "fields": "data/README.md"

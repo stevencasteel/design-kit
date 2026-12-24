@@ -49,6 +49,6 @@ For a review, stop at the findings. When implementation is requested, change one
 
 ## Go deeper only as needed
 
-[Cross-discipline checks](reference/connections.md) · [Interface layout and tokens](reference/layout.md) · [Theme park design](reference/places.md) · [Image production](reference/images.md) · [Source notes and corrections](reference/evidence.md) · [Rule lookup](data/README.md)
+[Cross-discipline checks](reference/connections.md) · [Interface layout and tokens](reference/layout.md) · [Theme park design](reference/places.md) · [Image production](reference/images.md) · [Tripo 3D models](reference/tripo.md) · [Source notes and corrections](reference/evidence.md) · [Rule lookup](data/README.md)
 
 Use the project’s actual constraints before adopting a studio technique or a numerical recommendation. Keep native units distinct. Check the applicable primary document before calling something a requirement. A screenshot cannot establish input latency, a code review cannot confirm a mix, and one successful run cannot demonstrate player comprehension.

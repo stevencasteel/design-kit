@@ -29,7 +29,7 @@ Browse the [prompt guide](PROMPTS.md) or ask by name. Try “Use Toy Aisle Emble
 | [06 · Lighting and materials](guides/06.md) | [11 · Systems and narrative](guides/11.md) |
 | [07 · Visual effects](guides/07.md) | [12 · Performance and reliability](guides/12.md) |
 
-For problems that span disciplines, use the [comparison tests](reference/connections.md). Additional references cover [layout and spacing](reference/layout.md), [theme park design](reference/places.md), [image production](reference/images.md) and [evidence limits](reference/evidence.md).
+For problems that span disciplines, use the [comparison tests](reference/connections.md). Additional references cover [layout and spacing](reference/layout.md), [theme park design](reference/places.md), [image production](reference/images.md), [Tripo 3D models](reference/tripo.md) and [evidence limits](reference/evidence.md).
 
 ## Retrieve a specific rule
 

@@ -2,7 +2,7 @@
 
 Use this workflow only for authorized asset work. These are production preferences from earlier projects. Confirm availability and project-specific settings. Keep prompts and references private unless cleared for sharing.
 
-See [named image prompts](../prompts/README.md) for reusable templates and background settings.
+See [named image prompts](../prompts/README.md) for reusable templates and background settings. For a 3D model, follow the [Tripo workflow](tripo.md).
 
 ## Choose the tool
 
