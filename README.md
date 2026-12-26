@@ -16,7 +16,7 @@ See [project setup](reference/setup.md) for update options.
 
 ## Prompts
 
-Browse the [prompt guide](PROMPTS.md) or ask by name. Try “Use Toy Aisle Emblem with Cutout Gray for a bicycle repair shop called Spoke Works.”
+Browse the [prompt guide](prompts/README.md) or ask by name. Try “Use Toy Aisle Emblem with Cutout Gray for a bicycle repair shop called Spoke Works.”
 
 ## Build it: picture to photoreal, playable 3D
 
@@ -59,7 +59,8 @@ After editing Markdown or JSONL, regenerate the indexes, validate and review the
 ```sh
 python3 tools/kit.py --build
 python3 tools/kit.py --check
+python3 -m unittest discover tests
 git diff
 ```
 
-The checks cover file references, rule IDs, source joins, guide coverage and generated indexes. They do not verify external links, interpretation or current platform policies.
+The checks cover file references, rule IDs, source joins, guide coverage and generated indexes. They do not verify external links, interpretation or current platform policies. The tests cover the lookup and pipeline tools. Pipeline tests are skipped without `pillow` and `numpy`.

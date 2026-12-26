@@ -1,5 +1,7 @@
 # Prompts
 
+These templates are based on tried-and-true prompts from past projects. Use them as starting points when appropriate or when Steven refers to one by name.
+
 ## Image prompts
 
 Ask for a template by name. For example, “Use **Toy Aisle Emblem** for Driftwood Repair, pure symbol, **Cutout Gray**. Write the prompt only.”

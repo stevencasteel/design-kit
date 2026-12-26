@@ -1,4 +1,4 @@
-"""Lay a floor grid over a picture to find the camera that painted it.
+"""Lay a floor grid over a picture to find the camera that painted it. Needs: pip install pillow
 
 python3 tools/pipeline/plane.py <picture.png> <out.png> "horizon,eye,f,yaw[,roll[,tile]]" [more settings, up to 4]
 
@@ -9,50 +9,87 @@ python3 tools/pipeline/plane.py <picture.png> <out.png> "horizon,eye,f,yaw[,roll
 
 Red is the horizon, yellow and cyan are the seams. The grid is right when it runs parallel to the painted seams everywhere.
 """
-import sys, math
+import math
+import sys
+
 from PIL import Image, ImageDraw
 
-W, H = 1536, 1024
-picture = Image.open(sys.argv[1]).convert('RGB').resize((W, H))
+from canvas import HEIGHT, WIDTH, open_picture
+
+RED, YELLOW, CYAN = (255, 0, 0), (255, 255, 0), (0, 255, 255)
+STEPS = 160  # points along each seam
+REACH = 40  # half the length of a seam, before it is clipped to the floor in view
+GAP = 4  # pixels between pictures when several settings are compared
 
 
-def draw(horizon, eye, f=1100, yaw=20, roll=0, tile=3):
-    im = picture.copy()
-    d = ImageDraw.Draw(im)
-    t = math.atan((H / 2 - horizon) / f)
-    c, s = math.cos(t), math.sin(t)
-    cr, sr = math.cos(math.radians(roll)), math.sin(math.radians(roll))
-    cy, sy = math.cos(math.radians(yaw)), math.sin(math.radians(yaw))
+def turn(degrees):
+    return math.cos(math.radians(degrees)), math.sin(math.radians(degrees))
 
-    def pixel(x, y, z):
-        up, deep = (y - eye) * c - z * s, -z * c - (y - eye) * s
-        if deep < .5:
+
+def draw_grid(picture, horizon, eye, f=1100, yaw=20, roll=0, tile=3):
+    image = picture.copy()
+    pen = ImageDraw.Draw(image)
+    pitch = math.atan((HEIGHT / 2 - horizon) / f)
+    cos_pitch, sin_pitch = math.cos(pitch), math.sin(pitch)
+    cos_roll, sin_roll = turn(roll)
+    cos_yaw, sin_yaw = turn(yaw)
+
+    def project(x, y, z):
+        """Pixel of a point in the world, or None behind the camera."""
+        up = (y - eye) * cos_pitch - z * sin_pitch
+        depth = -z * cos_pitch - (y - eye) * sin_pitch
+        if depth < .5:
             return None
-        return W / 2 + f * (x * cr - up * sr) / deep, H / 2 - f * (x * sr + up * cr) / deep
+        return (WIDTH / 2 + f * (x * cos_roll - up * sin_roll) / depth,
+                HEIGHT / 2 - f * (x * sin_roll + up * cos_roll) / depth)
 
-    def line(a, b, color):
+    def seam(start, end, color):
         last = None
-        for i in range(161):
-            u, v = (a[n] + (b[n] - a[n]) * i / 160 for n in (0, 1))
-            x, z = u * cy - v * sy, u * sy + v * cy - 14
-            p = pixel(x, 0, z) if -28 <= z < -1 and abs(x) < 26 else None
-            if p and last:
-                d.line([last, p], fill=color, width=2)
-            last = p
+        for step in range(STEPS + 1):
+            u, v = (a + (b - a) * step / STEPS for a, b in zip(start, end))
+            x, z = u * cos_yaw - v * sin_yaw, u * sin_yaw + v * cos_yaw - 14
+            point = project(x, 0, z) if -28 <= z < -1 and abs(x) < 26 else None
+            if point and last:
+                pen.line([last, point], fill=color, width=2)
+            last = point
 
     for i in range(-12, 13):
-        line((i * tile, -40), (i * tile, 40), (255, 255, 0))
-        line((-40, i * tile), (40, i * tile), (0, 255, 255))
-    d.line([pixel(-60, eye, -60), pixel(60, eye, -60)], fill=(255, 0, 0), width=3)
-    d.text((10, 10), f'horizon {horizon} eye {eye} f {f} yaw {yaw} roll {roll} tile {tile}', fill='white')
-    return im
+        seam((i * tile, -REACH), (i * tile, REACH), YELLOW)
+        seam((-REACH, i * tile), (REACH, i * tile), CYAN)
+    ends = project(-60, eye, -60), project(60, eye, -60)
+    if all(ends):
+        pen.line(ends, fill=RED, width=3)
+    pen.text((10, 10), f'horizon {horizon} eye {eye} f {f} yaw {yaw} roll {roll} tile {tile}', fill='white')
+    return image
 
 
-tries = [draw(*map(float, a.split(','))) for a in sys.argv[3:7]]
-if len(tries) == 1:
-    tries[0].save(sys.argv[2])
-else:
-    out = Image.new('RGB', (W + 4, H + 4 if len(tries) > 2 else H // 2))
-    for n, im in enumerate(tries):
-        out.paste(im.resize((W // 2, H // 2)), ((n % 2) * (W // 2 + 4), (n // 2) * (H // 2 + 4)))
-    out.save(sys.argv[2])
+def contact_sheet(images):
+    """Two half-size pictures per row."""
+    w, h = WIDTH // 2, HEIGHT // 2
+    sheet = Image.new('RGB', (WIDTH + GAP, HEIGHT + GAP if len(images) > 2 else h))
+    for n, image in enumerate(images):
+        sheet.paste(image.resize((w, h)), ((n % 2) * (w + GAP), (n // 2) * (h + GAP)))
+    return sheet
+
+
+def parse_settings(text):
+    try:
+        values = [float(v) for v in text.split(',')]
+    except ValueError:
+        values = []
+    if not 2 <= len(values) <= 6:
+        sys.exit(f'Settings "{text}" should look like "horizon,eye,f,yaw[,roll[,tile]]"')
+    return values
+
+
+def main(args):
+    if not 3 <= len(args) <= 6:
+        sys.exit(__doc__)
+    settings = [parse_settings(text) for text in args[2:]]
+    picture = open_picture(args[0])
+    images = [draw_grid(picture, *values) for values in settings]
+    (images[0] if len(images) == 1 else contact_sheet(images)).save(args[1])
+
+
+if __name__ == '__main__':
+    main(sys.argv[1:])
